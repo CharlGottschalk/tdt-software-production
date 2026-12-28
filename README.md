@@ -4,13 +4,15 @@
 
 A [ThisDamnThing](https://usetdt.com) stack for taking software projects from a brief to working code. It
 provides skills and templates for project onboarding, planning, implementation
-and handoffs, plus optional project rules and pre-commit privacy review. Work
+and handoffs, plus optional project rules, pre-commit privacy review and a
+hands-on test playbook. Work
 stays in your linked source repository, with questions handled in chat or [ThisDamnThing](https://usetdt.com) UI.
 
 ## Release status
 
-Version: **0.4.0**. Canonical source: [CharlGottschalk/tdt-software-production](https://github.com/CharlGottschalk/tdt-software-production).
-0.4.0 adds project graph guidance (skills query an existing
+Version: **0.5.0**. Canonical source: [CharlGottschalk/tdt-software-production](https://github.com/CharlGottschalk/tdt-software-production).
+0.5.0 adds the `playbook` and `play` skills for testing a project by hand, or with
+nested agent sessions, before launch. 0.4.0 added project graph guidance (skills query an existing
 [graphify](https://github.com/Graphify-Labs/graphify) graph before broad searches;
 community integration, not affiliated with or endorsed by Graphify Labs) and a
 non-interactive privacy review with commit-only resume for orchestrators. It is

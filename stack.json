@@ -1,7 +1,7 @@
 {
   "contract_version": 1,
   "id": "tdt-software-production",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Briefs, tasks and software delivery in linked projects, with optional core UI.",
   "author": "ThisDamnThing",
   "license": "Apache-2.0",
@@ -15,7 +15,9 @@
     "skills/tdt-software-production-tasks/SKILL.md",
     "skills/tdt-software-production-triage/SKILL.md",
     "skills/tdt-software-production-constitution/SKILL.md",
-    "skills/tdt-software-production-pii/SKILL.md"
+    "skills/tdt-software-production-pii/SKILL.md",
+    "skills/tdt-software-production-playbook/SKILL.md",
+    "skills/tdt-software-production-play/SKILL.md"
   ],
   "hooks": [],
   "knowledge": [],
@@ -34,6 +36,8 @@
     "templates/brief.json",
     "templates/plan.json",
     "templates/task.json",
+    "templates/playbook.md",
+    "templates/playbook-run.md",
     "templates/constitution.md",
     "templates/constitution-loader.py",
     "templates/constitution-setup.py",
@@ -43,7 +47,8 @@
     "docs/workflow.md",
     "docs/usage.md",
     "docs/constitution.md",
-    "docs/privacy-review.md"
+    "docs/privacy-review.md",
+    "docs/playbook.md"
   ],
   "marketplace": {
     "extension_type": "capability",
@@ -120,7 +125,7 @@
       },
       {
         "type": "process",
-        "scope": "Local shell, Git, validation tools, project helpers and, when a project graph exists, the graphify CLI.",
+        "scope": "Local shell, Git, validation tools, project helpers, a browser and host sessions for playbook testing and, when a project graph exists, the graphify CLI.",
         "purpose": "Run authorized validation and development commands.",
         "data_leaves_machine": "None."
       },

@@ -211,6 +211,13 @@ Keep access URLs/tokens out of handoffs/brain. Record IDs/cursor if paused. Cust
 HTML/JS may use core tdt.submit/tdt.action when useful, with the same input and
 approval rules; standard controls are sufficient for the supplied interviews.
 
+## Playbook
+
+The hands-on acceptance test lives in
+`PROJECT/.tdt-project/tdt-software-production/playbook/`. Its files, codes, statuses
+and approval rules are in the [playbook reference](playbook.md). Run status is kept
+only in the run file; the task system still owns the status of any fix.
+
 ## Constitution
 
 See [Project constitution](constitution.md) for the optional interview/direct-ID

@@ -6,14 +6,14 @@ This file is not part of stack.json and does not claim a published listing.
 
 - ID: tdt-software-production
 - Description: Briefs, tasks and software delivery in linked projects, with optional core UI.
-- Version: 0.4.0
+- Version: 0.5.0
 - Breaking change: project artifacts use `.tdt-project/tdt-software-production/`,
   with shared identity in `.tdt-project/project.json`; no legacy layout support.
   Keep existing marketplace versions available until this replacement is published.
 - Author: ThisDamnThing
 - License: Apache-2.0
 - Copyright: Charl Gottschalk
-- Skills: all ten skills explicitly listed in stack.json; start with
+- Skills: all twelve skills explicitly listed in stack.json; start with
   /tdt-software-production-add or /tdt-software-production-brief
 - Source repository: https://github.com/CharlGottschalk/tdt-software-production
 

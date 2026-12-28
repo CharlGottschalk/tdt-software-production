@@ -79,10 +79,32 @@ session can resume with the relevant decisions and next steps.
 | `close <task-id>` | Complete or cancel selected work and save a handoff. |
 | `constitution <project-id>` | Define project rules and configure local startup loading. |
 | `pii <project-id>` | Review staged changes and the complete proposed commit message. |
+| `playbook <project>` | Write or update the hands-on test playbook. |
+| `play <project> [--auto]` | Work through the playbook, or have agents test it first. |
 
 Each action uses the `tdt-software-production-` prefix. For optional setup and
 review, see [project constitution](constitution.md) and
 [privacy review](privacy-review.md).
+
+## Test before launch
+
+`/tdt-software-production-playbook <project>` lists every feature it finds and shows
+you an outline. Once you approve it, it writes a playbook of runs. Each run has a
+code, such as `AC-R014`, and tells you what to click, what to enter and what should
+happen: green scenarios that should work, and red ones that should be refused.
+Security runs, such as `AC-S003`, check that people can't reach data that isn't
+theirs.
+
+`/tdt-software-production-play <project>` suggests the next run and guides you
+through it. Reply with the code to accept it (`AC-R014 accepted`) or report a problem
+(`AC-R014.R3 still saved the form`). You choose whether to fix it now or create a
+task.
+
+Add `--auto` to have agents test first, using a smaller model for content checks and
+a stronger one for complex or security runs. This starts nested sessions, so it needs
+a host that supports them, such as the Claude desktop app, and it uses your plan's
+allowance. Agents never accept a run; only you do. Use test environments and made-up
+data only. See the [playbook reference](playbook.md).
 
 ## Answer questions in chat or [ThisDamnThing](https://usetdt.com) UI
 
